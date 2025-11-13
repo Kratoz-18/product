@@ -10,7 +10,7 @@ public class HomeController {
     public String greet() {
 
         System.out.println("priyanshu");
-        return "welcome to kratoz";
+        return "welcome to the kratoz";
     }
     @RequestMapping("/about")
     public String about(){
